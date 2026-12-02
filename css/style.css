@@ -22,6 +22,7 @@ p {
     max-width: 65ch;
 }
 /* CSS PAGE D'ACCUEIL*/
+
 /*barre de navigation*/
 header{
     display : flex;
@@ -209,6 +210,7 @@ footer a:hover{
 }
 
 /*CSS DE LA PAGE ETAPE*/
+
 /*disposition de la liste des images*/
 .listetapes{
     display: grid;
@@ -254,6 +256,78 @@ footer a:hover{
     background-color: #c8392b; 
     transform: translateX(-8px);
 }
+
+/*CSS DE LA PAGE SEMIS*/
+/*style de la section texte*/
+.texte{
+    display: block;
+    background-color:#e6f0dc;
+    border-left: 6px solid(#2f7d44);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 48px;
+}
+.texte p{
+    margin: 0 auto;
+}
+
+
+.image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: center;     /* la légende est centrée en hauteur face à l'image */
+}
+.image img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.image img:hover {
+    transform: scale(1.04);                   
+    box-shadow: 0 8px 20px rgba(31, 61, 43, 0.35);
+}
+
+.image figcaption{
+    background-color: white;
+    border-left: 6px solid(#2f7d44);
+    border-radius: 0 12px 12px 0;
+    padding: 16px;
+    font-weight: 600;
+    color:#1f3d2b;
+    transition: border-color 0.3s ease, color 0.3s ease;
+    animation: apparition 0.7s ease-out backwards;
+}
+/*style sur les boutons cliquable*/
+.boutonclic{
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap: 16px;
+}
+.boutonclic a{
+    display: inline-block;
+    background-color:#22302a;
+    color:#ffffff;
+    text-decoration:none;
+    font-weight: 600;
+    padding: 0.8rem 1.6rem;
+    margin-top: 25px;
+    border-radius: 999px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.boutonclic a:hover{
+    background-color:#c8392b;
+    transform: translateX(-8px);
+}
+/*pour que le bouton suivant glisse dans le sens fde la flèche*/
+.boutonclic a:last-child:hover{
+    transform: translateX(8px);
+} 
+
+    
+
 
 
 
