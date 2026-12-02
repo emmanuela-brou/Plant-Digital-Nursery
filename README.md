@@ -15,7 +15,7 @@ OBJECTIF
 L'objectif de ce projet est de concevoir une plateforme numérique interactive permettant de comprendre et de visualiser toutes les étapes de comment réaliser une pépinière : de la préparation du site jusqu'au répiquage.
 
 LIMITE
-- 
+- Les informations sur la réalisation d'une pépinière du poivron ne sont pas stricte, les information sont aussi donnée dans la réalisation d'une pépinière de façon générale.
 
 DEROULEMENT    
 Le projet suit la logique suivante :
