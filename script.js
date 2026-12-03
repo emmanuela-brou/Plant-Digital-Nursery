@@ -42,7 +42,7 @@ const questions = [
         bonneReponse: 2
     },
     {
-        question: "Aprèsy le semis que faut-il faire pour la reussite d'une pépinière ?",
+        question: "Après le semis que faut-il faire pour la reussite d'une pépinière ?",
         reponses: [
             "Faire des entretients",
             "Faire des photos",
@@ -51,8 +51,12 @@ const questions = [
         bonneReponse: 0
     }
 ];
+//vérification du type et la taille du tableau//
+console.log("Mon tableau :", questions);
+console.log("Type du tableau :", typeof questions);
+console.log("Nombre de questions :", questions.length);
 //suivre la question sur la quelle nous somme//
-let numeroQuestion = 1;
+let numeroQuestion = 0;
 function afficherQuestion() {
     const q = questions[numeroQuestion]; //pour afficher la question actuelle//
     question.textContent = q.question;  //pour afficher le texte de la question
@@ -73,14 +77,16 @@ function afficherQuestion() {
 
 }
 boutonSuivant.addEventListener("click", function(){
-    numeroQuestion++;  //augmente le numéro de la question de 1//
-    if(numeroQuestion < question.length) {
+    numeroQuestion++;       //augmente le numéro de la question de 1//
+    console.log("Numéro actuel :", numeroQuestion);
+    console.log("Nombre total de questions :", questions.length);
+    if(numeroQuestion < questions.length) {
         afficherQuestion();
         resultat.textContent = "";
     } else {
-        resultat.textContent = "Bravo ! Tu as terminé le quiz.";
+        question.textContent = "Bravo ! Tu as terminé le quiz.";
         reponses.innerHTML = "";
         boutonSuivant.style.display = "none";  // masque le bouton//
     }
-})
+});
 afficherQuestion();
