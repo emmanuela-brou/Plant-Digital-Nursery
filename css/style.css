@@ -257,7 +257,7 @@ footer a:hover{
     transform: translateX(-8px);
 }
 
-/*CSS DE LA PAGE SEMIS*/
+/*CSS DEs pages des différentes étapes*/
 /*style de la section texte*/
 .texte{
     display: block;
@@ -270,8 +270,7 @@ footer a:hover{
 .texte p{
     margin: 0 auto;
 }
-
-
+/*style sur les images et les légende*/
 .image {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -288,7 +287,6 @@ footer a:hover{
     transform: scale(1.04);                   
     box-shadow: 0 8px 20px rgba(31, 61, 43, 0.35);
 }
-
 .image figcaption{
     background-color: white;
     border-left: 6px solid(#2f7d44);
@@ -321,12 +319,11 @@ footer a:hover{
     background-color:#c8392b;
     transform: translateX(-8px);
 }
-/*pour que le bouton suivant glisse dans le sens fde la flèche*/
+/*pour que le bouton suivant glisse dans le sens de la flèche*/
 .boutonclic a:last-child:hover{
     transform: translateX(8px);
 } 
 
-    
 
 
 
